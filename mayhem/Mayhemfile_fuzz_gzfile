@@ -1,0 +1,9 @@
+project: savantenvs/overlaybd
+target: fuzz_gzfile
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_gzfile/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_gzfile
+    libfuzzer: true
+    timeout: 10

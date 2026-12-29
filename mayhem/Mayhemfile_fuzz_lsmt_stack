@@ -1,0 +1,9 @@
+project: savantenvs/overlaybd
+target: fuzz_lsmt_stack
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_lsmt_stack/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_lsmt_stack
+    libfuzzer: true
+    timeout: 10

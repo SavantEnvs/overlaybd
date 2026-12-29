@@ -1,0 +1,9 @@
+project: savantenvs/overlaybd
+target: fuzz_erofs_tar
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_erofs_tar/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_erofs_tar
+    libfuzzer: true
+    timeout: 10

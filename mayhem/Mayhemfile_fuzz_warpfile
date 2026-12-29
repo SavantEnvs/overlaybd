@@ -1,0 +1,9 @@
+project: savantenvs/overlaybd
+target: fuzz_warpfile
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_warpfile/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_warpfile
+    libfuzzer: true
+    timeout: 10

@@ -1,0 +1,1 @@
+{"repoBlobUrl":"https://reg.example/v2/img/blobs","lowers":[{"digest":"sha256:abc","size":4096,"dir":"/l0"},{"file":"/x/y","size":7}],"upper":{"index":"/u/idx","data":"/u/data"},"block4k":false}
